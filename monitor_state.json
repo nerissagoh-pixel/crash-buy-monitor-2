@@ -5,8 +5,8 @@
     ],
     "peak": 781.6199951171875,
     "peak_date": "06 Oct 2026",
-    "last_price": 733.6699829101562,
-    "last_drawdown": 6.134696208717403
+    "last_price": 730.364990234375,
+    "last_drawdown": 6.557535017400353
   },
   "nasdaq": {
     "triggered": [
@@ -16,8 +16,8 @@
     ],
     "peak": 762.8599853515625,
     "peak_date": "06 Oct 2026",
-    "last_price": 660.510009765625,
-    "last_drawdown": 13.4166134744595
+    "last_price": 655.3400268554688,
+    "last_drawdown": 14.09432406479459
   },
   "msci": {
     "triggered": [
@@ -28,15 +28,15 @@
     "last_price": 141.52000427246094,
     "last_drawdown": 12.290053350436542
   },
-  "last_run_utc": "2026-12-04T14:30:48.632543+00:00",
+  "last_run_utc": "2026-12-04T15:30:49.617535+00:00",
   "msci_urth": {
     "triggered": [
       "Tranche 1"
     ],
     "peak": 211.94000244140625,
     "peak_date": "13 Aug 2026",
-    "last_price": 199.68499755859375,
-    "last_drawdown": 5.782299113731757
+    "last_price": 198.89500427246094,
+    "last_drawdown": 6.155042945491983
   },
   "msci_iwda": {
     "triggered": [
@@ -44,7 +44,7 @@
     ],
     "peak": 149.8300018310547,
     "peak_date": "13 Aug 2026",
-    "last_price": 141.27000427246094,
-    "last_drawdown": 5.713139861164676
+    "last_price": 140.3699951171875,
+    "last_drawdown": 6.313826735805625
   }
 }
