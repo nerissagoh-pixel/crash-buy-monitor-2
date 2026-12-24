@@ -28,7 +28,7 @@
     "last_price": 141.52000427246094,
     "last_drawdown": 12.290053350436542
   },
-  "last_run_utc": "2026-12-23T21:30:59.692972+00:00",
+  "last_run_utc": "2026-12-24T13:05:47.326629+00:00",
   "msci_urth": {
     "triggered": [
       "Tranche 1"
@@ -44,7 +44,7 @@
     ],
     "peak": 149.8300018310547,
     "peak_date": "13 Aug 2026",
-    "last_price": 140.1199951171875,
-    "last_drawdown": 6.480682503639022
+    "last_price": 141.25,
+    "last_drawdown": 5.7264911741303495
   }
 }
